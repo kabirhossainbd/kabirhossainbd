@@ -34,7 +34,7 @@
 
 ###
 
-<p align="left">I'm Md. Kabir Hossain, from Bangladesh<br><br>🔭 I’m working as a Mobile Application Developer (Flutter) with 4+ years of experience, specializing in Android and iOS development.<br>📚 I'm currently learning advanced Flutter techniques, Firebase integrations, and scalable app architectures.<br>⚡ In my free time, I explore new technologies, contribute to open-source projects, and experiment with UI/UX improvements.</p>
+<p align="left">I'm Md. Kabir Hossain, from Bangladesh<br><br>🔭 I’m working as a Mobile Application Developer (Flutter) with 5+ years of experience, specializing in Android and iOS development.<br>📚 I'm currently learning advanced Flutter techniques, Firebase integrations, and scalable app architectures.<br>⚡ In my free time, I explore new technologies, contribute to open-source projects, and experiment with UI/UX improvements.</p>
 
 ###
 
